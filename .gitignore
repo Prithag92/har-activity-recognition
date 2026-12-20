@@ -1,0 +1,17 @@
+# Data and model artifacts (check dataset licence before sharing)
+data/
+*.csv
+*.pkl
+*.joblib
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
