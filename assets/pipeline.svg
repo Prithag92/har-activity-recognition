@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 210" role="img" aria-label="Machine learning workflow from sensors to activity classification">
+<defs><style>.b{fill:#172b4d}.t{font:600 17px Arial;fill:#fff}.s{font:13px Arial;fill:#dce7f5}.a{stroke:#5a789d;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#5a789d"/></marker></defs>
+<g><rect x="10" y="45" width="175" height="115" rx="14" class="b"/><text x="97" y="85" text-anchor="middle" class="t">IMU sensors</text><text x="97" y="112" text-anchor="middle" class="s">Accelerometer</text><text x="97" y="132" text-anchor="middle" class="s">Gyroscope</text></g>
+<path d="M190 102 H225" class="a"/>
+<g><rect x="235" y="45" width="175" height="115" rx="14" class="b"/><text x="322" y="85" text-anchor="middle" class="t">Data cleaning</text><text x="322" y="112" text-anchor="middle" class="s">Timestamps</text><text x="322" y="132" text-anchor="middle" class="s">Sessions / duplicates</text></g>
+<path d="M415 102 H450" class="a"/>
+<g><rect x="460" y="45" width="175" height="115" rx="14" class="b"/><text x="547" y="85" text-anchor="middle" class="t">Feature engineering</text><text x="547" y="112" text-anchor="middle" class="s">Magnitude features</text><text x="547" y="132" text-anchor="middle" class="s">Rolling statistics</text></g>
+<path d="M640 102 H675" class="a"/>
+<g><rect x="685" y="45" width="175" height="115" rx="14" class="b"/><text x="772" y="85" text-anchor="middle" class="t">Model training</text><text x="772" y="112" text-anchor="middle" class="s">LR · Random Forest</text><text x="772" y="132" text-anchor="middle" class="s">XGBoost</text></g>
+<path d="M865 102 H900" class="a"/>
+<g><rect x="910" y="45" width="175" height="115" rx="14" class="b"/><text x="997" y="85" text-anchor="middle" class="t">Prediction</text><text x="997" y="112" text-anchor="middle" class="s">Standing / walking</text><text x="997" y="132" text-anchor="middle" class="s">Prototype evaluation</text></g></svg>
